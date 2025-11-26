@@ -1,0 +1,44 @@
+<app-user></app-user>
+
+<app-login></app-login>
+<app-signup></app-signup>
+Name : {{firstName}} {{lastName}} <br/>
+Email : {{email}} <br>
+Phone : {{phone}} <br>
+Age : {{age}} <br>
+Hobby : {{hobbies[1]}} <br>
+Address : {{ address.street }}, {{address.city}}, {{address.state}} <br>
+
+<hr/>
+
+First Number: <input type="text" #num1 name="num1" id="num1" [value]="firstNumber"> <br>
+Second Number: <input type="text" #num2 name="num2" id="num2" [value]="secondNumber">
+<button (click)="getSun(num1.value, num2.value)">add</button>
+
+<h1>Sum: {{ this.sum}}</h1>
+
+<button (click)="clickHere()">Click here</button>
+<h2> {{this.count}}</h2>
+
+<div (mousemove)="clickHere()" style="background-color: aliceblue; height: 200px; width: 200px;">
+
+</div> <br>
+
+<select name="select" (change)="changeColor($event.target.value)" id="">
+<option value="Red">Red</option>
+<option value="Blue">Blue</option>
+<option value="Green">Green</option>
+</select>
+
+<h2>Color selected is: {{ color }}</h2>
+
+<input type="text" (keydown)="handleKeyDown($event.target.value)">
+
+<h2>Text: {{ text }}</h2>
+
+<p class="success">Success Message Here...</p>
+<p class="error">Error Message Here...</p>
+<p class="special">Special Message Here...</p>
+<p [class.error]="hasError">Conditional Class Binding...</p>
+<p [class]="multiClasses">Multiple Class Binding... </p>
+<p [class]="conditionalMultiClasses">Conditional Applied Multiple Class Binding...</p>
