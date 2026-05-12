@@ -11,11 +11,11 @@ export class AppComponent {
   firstName = 'Jhonata';
   lastName = 'Lopes';
   email = 'jhonatalopes@gmail.com';
-  phone = '0830743365';
-  age = 26;
+  phone = '083-12345678';
+  age = 27;
   hobbies = ['Watch videos about Technology','Play video games','go to the gym'];
   address = {
-    street : 'apt 12 hildon house',
+    street : 'apt 14 hildon house',
     city : 'Dublin',
     state: 'CO. Dublin'
   }
